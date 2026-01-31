@@ -1,16 +1,15 @@
+body {
+  scroll-behavior: smooth;
+}
 
-  body {
-    scroll-behavior: smooth;
-  }
-
-  .hero {
-    min-height: 60vh;
-    display: flex;
-    align-items: center;
-    background: linear-gradient(135deg, #212529, #343a40);
-    color: white;
-    padding-top: 4rem; /* compensa navbar fixed */
-  }
+.hero {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, #212529, #343a40);
+  color: rgb(255, 255, 255);
+  padding-top: 4rem;
+}
 
 .hero-img {
   width: 300px;
@@ -26,15 +25,23 @@
   box-shadow: 0 0 25px rgba(248, 249, 250, 0.35);
 }
 
-  .section-padding {
-    padding: 4rem 0;
-  }
+.section-padding {
+  padding: 4rem 0;
+}
 
-  .portfolio-img {
-    object-fit: cover;
-    height: 220px;
-  }
-  .card {
+#educacion .container,
+#ejecutivo .container {
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  border-radius: 12px;
+  padding: 2rem;
+}
+
+.portfolio-img {
+  object-fit: cover;
+  height: 220px;
+}
+
+.card {
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -51,8 +58,7 @@
   transform: scale(1.05);
 }
 
-  footer {
-    background-color: #212529;
-    color: #f8f9fa;
-  }
-
+footer {
+  background-color: #212529;
+  color: #f8f9fa;
+}
